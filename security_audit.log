@@ -1,0 +1,11 @@
+2026-12-05 11:53:29 | INFO | ACCESS GRANTED - Biometric and Out-of-Band OTP verified.
+2026-12-05 11:54:00 | INFO | ACCESS GRANTED - Biometric and Out-of-Band OTP verified.
+2026-12-05 11:54:14 | WARNING | ACCESS DENIED - Invalid OTP submitted after facial verification.
+2026-12-05 12:12:38 | INFO | ACCESS GRANTED - Biometric and Out-of-Band OTP verified.
+2026-12-05 12:12:53 | WARNING | ACCESS DENIED - Invalid OTP submitted after facial verification.
+2026-12-05 12:13:07 | WARNING | ACCESS DENIED - Biometric failure: No valid face detected within capture window.
+2026-12-05 12:13:20 | WARNING | ACCESS DENIED - Biometric failure: No valid face detected within capture window.
+2026-12-05 12:29:32 | INFO | ACCESS GRANTED - Biometric and Out-of-Band OTP verified.
+2026-12-05 12:29:53 | INFO | ACCESS GRANTED - Biometric and Out-of-Band OTP verified.
+2026-12-05 12:30:52 | INFO | ACCESS GRANTED - Biometric and Out-of-Band OTP verified.
+2026-12-11 20:38:45 | INFO | ACCESS GRANTED - Biometric and Out-of-Band OTP verified.
